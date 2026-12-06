@@ -31,6 +31,27 @@ export const experience: Experience[] = [
 
 export const projects: Project[] = [
     {
+        id: "proj-8",
+        name: "Meals - A Delicious Journey",
+        description:
+            "Meals - A Delicious Journey is an Android app for discovering and searching for meal recipes.",
+        techStack: [
+            "React",
+            "React Native",
+            "Expo",
+            "TypeScript",
+            "Tailwind CSS 4",
+            "Private REST API",
+            "AsyncStorage",
+        ],
+        liveUrl:
+            "https://play.google.com/store/apps/details?id=com.ttsaryanski.meals",
+        githubUrl: "https://github.com/ttsaryanski/Meals",
+        status: "active",
+        singlePage: true,
+        children: [],
+    },
+    {
         id: "proj-7",
         name: "Cocktails - Bar in Pocket",
         description:
@@ -41,7 +62,7 @@ export const projects: Project[] = [
             "Expo",
             "TypeScript",
             "Tailwind CSS 4",
-            "Appwrite",
+            "Private REST API",
             "AsyncStorage",
         ],
         liveUrl:
